@@ -33,6 +33,7 @@ Important: This is the only chance for you to save the private key file.
 If you do not set these permissions, then you cannot connect to your instance using this key pair.
 
 **Deliverable-1:** Screenshot of your console showing a key pair was created
+
 <img width="620" height="216" alt="{87A92B0D-E4FB-431D-80BC-5668DCEFD2D4}" src="https://github.com/user-attachments/assets/b76a9d70-60ab-48f4-8ca1-1e7f6924ef2f" />
 
 ## Step 2. Create a security group
@@ -48,39 +49,28 @@ Alternatively, you can use the search phrase "what is my IP address" in an Inter
 
 If you are connecting through an Internet service provider (ISP) or from behind a firewall without a static IP address, you need to find out the range of IP addresses used by client computers.
 
-For our labs - you can start with using the /24 for your Public IP
-For example, if Google "What is my IP" shows 72.232.18.56 - you can start with 72.232.18.0/24
-If your IP is showing up as IPv6 - try some other What is My IP services to get your IPv4 address
-It is easy to modify Security Groups later if your IP changes
-You can create a custom security group using one of the following methods.
+* For our labs - you can start with using the /24 for your Public IP
+* For example, if Google "What is my IP" shows 72.232.18.56 - you can start with 72.232.18.0/24
+* If your IP is showing up as IPv6 - try some other What is My IP services to get your IPv4 address
+* It is easy to modify Security Groups later if your IP changes
 
-To create a security group with least privilege
+_To create a security group with least privilege_
 
-Continue working in the Amazon EC2 console 
+1. Continue working in the Amazon EC2 console 
+2. From the upper right navigation bar, make sure that the US-East 1 (N. Virgina) Region is selected. Security groups are specific to a Region, so you should select the same Region in which you created your key pair.
+3. In the navigation pane, choose Security Groups.
+4. Choose Create security group.
+5. In the Basic details section, do the following:
 
-From the upper right navigation bar, make sure that the US-East 1 (N. Virgina) Region is selected. Security groups are specific to a Region, so you should select the same Region in which you created your key pair.
+* Enter a name for the new security group and a description. Use a name that is easy for you to remember, such as your user name, followed by _SG_, plus the Region name. For example, me_SG_uswest2.
+<img width="582" height="119" alt="{4C4CA328-49C1-4F75-B7D4-0EC0259BFEFB}" src="https://github.com/user-attachments/assets/3bc610e5-7077-4e04-9c02-245c17cb317f" />
 
-In the navigation pane, choose Security Groups.
+* In the VPC list, select your default VPC for the Region.
+6. In the Inbound rules section, create the following rules (choose Add rule for each new rule):
+* Choose HTTP from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+* Choose HTTPS from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+* Choose SSH from the Type list. In the Source box, choose My IP to automatically populate the field with the public IPv4 address of your local computer. Alternatively, choose Custom and specify the public IPv4 address of your network in CIDR notation using the IP network you documented above ( Format example: 203.0.113.0/24).
+7. Choose Create security group.
 
-Choose Create security group.
-
-In the Basic details section, do the following:
-
-Enter a name for the new security group and a description. Use a name that is easy for you to remember, such as your user name, followed by _SG_, plus the Region name. For example, me_SG_uswest2.
-
-In the VPC list, select your default VPC for the Region.
-
-In the Inbound rules section, create the following rules (choose Add rule for each new rule):
-
-Choose HTTP from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
-
-Choose HTTPS from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
-
-Choose SSH from the Type list. In the Source box, choose My IP to automatically populate the field with the public IPv4 address of your local computer. Alternatively, choose Custom and specify the public IPv4 address of your network in CIDR notation using the IP network you documented above ( Format example: 203.0.113.0/24).
-
- 
-
-Choose Create security group.
-
-
-Deliverable-2: Screenshot showing security group created
+**Deliverable-2:** Screenshot showing security group created
+<img width="974" height="602" alt="{B09A2E78-D3D9-45B3-ACB0-49F9A027E9AC}" src="https://github.com/user-attachments/assets/137de763-fdd6-4dce-b530-dabb3fba7266" />
