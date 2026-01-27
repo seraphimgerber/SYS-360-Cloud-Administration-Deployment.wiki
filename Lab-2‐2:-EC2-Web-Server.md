@@ -1,0 +1,26 @@
+In this lab, you will launch an instance in AWS, set it up as a web server, configure an additional SSH user, and allow connections to the web page.
+
+Requirements:
+* User a free-tier instance
+* OS is your choice - but select an AMI and instance type that is free-tier (a Linux system is probably easiest)
+* Install a web service on the instance - again, you can select the platform but a common one for whichever OS you select is probably best
+* Create a custom web homepage with your name, date, etc.
+## Step 1: Launch a Free-Tier EC2 AWS instance
+* Log into your AWS Educate Learner Lab Console at https://awsacademy.instructure.com//courses/107324 
+* OS is your choice - but select an AMI and instance type that is free-tier (a Linux system is probably easiest)
+* Check your launch settings to make sure you will be able to access it!
+## Step 2: Install a web service
+* Install/configure/start a web service on your instance (e.g. Apache)
+* Prof. Google is OK!
+* **Deliverable-1: Submit screenshot of successful connection to web service from your workstation browser**
+## Step 3: Create a custom homepage for your web server
+* Create a custom home page for your webserver with your name and date. 
+* Make sure your file is in the correct path and is named properly
+* **Deliverable-2: Submit screenshot of successful connection to your custom web page from lab computer browser**
+## Step 4: Create a new user on your instance and allow password SSH for that user
+* By default, most EC2 instances only allow key authentication.
+* Add a new user and update the SSH configuration to allow for password authentication for non-root users
+* **Deliverable-3: Submit screenshot of successful ssh auth to server from your new user**
+## Step 5: Terminate Instance
+* Once you are done - terminate the instance so there are no charges
+* ** Deliverable-4: Submit screenshot showing terminated instance**
