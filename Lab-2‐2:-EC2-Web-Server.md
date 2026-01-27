@@ -23,4 +23,4 @@ Requirements:
 * **Deliverable-3: Submit screenshot of successful ssh auth to server from your new user**
 ## Step 5: Terminate Instance
 * Once you are done - terminate the instance so there are no charges
-* ** Deliverable-4: Submit screenshot showing terminated instance**
+* **Deliverable-4: Submit screenshot showing terminated instance**
