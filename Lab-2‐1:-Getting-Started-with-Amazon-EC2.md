@@ -47,8 +47,7 @@ d. Save
 14. It can take a few minutes for the instance to be ready so that you can connect to it. Check that your instance has passed its status checks; you can view this information in the Status Checks column.
 
 **Deliverable-1: Submit Screenshot that shows your instance running in EC2 Console**
-<img width="805" height="200" alt="image" src="https://github.com/user-attachments/assets/25fb25a9-f656-43cb-88e6-e8961df68788" />
-<img width="848" height="79" alt="image" src="https://github.com/user-attachments/assets/8ce1052f-37a2-4bb8-b346-b254873ad5a6" />
+<img width="555" height="161" alt="image" src="https://github.com/user-attachments/assets/29e7a3e5-5706-45e5-8279-93ad55f9350e" />
 
 ## Step 2: Connect to your instance
 There are several ways to connect to your Linux instance. For more information, see [Connect to your Linux instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html).
@@ -63,6 +62,7 @@ Note:
 * Also, OpenSSH can (and may already) be installed in Windows 10 - so you can try the ssh command with the .pem file from a powershell terminal
 
 **Deliverable-2: Submit Screenshot showing successful connection**
+<img width="553" height="194" alt="image" src="https://github.com/user-attachments/assets/66a8be04-7deb-446c-8ab5-82bf5659c345" />
 
 ## Step 3: Clean up your instance
 After you've finished with the instance that you created for this tutorial, you should clean up by terminating the instance. 
@@ -81,3 +81,4 @@ To terminate your instance
 Amazon EC2 shuts down and terminates your instance. After your instance is terminated, it remains visible on the console for a short while, and then the entry is deleted.
 
 **Deliverable-3: Submit Screenshot showing instance terminated in EC2 console**
+<img width="702" height="73" alt="image" src="https://github.com/user-attachments/assets/fcd33909-f3ef-414a-8e2b-235e3545fea4" />
