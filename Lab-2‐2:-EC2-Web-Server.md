@@ -28,6 +28,12 @@ Access using the public DNS name.
 * By default, most EC2 instances only allow key authentication.
 * Add a new user and update the SSH configuration to allow for password authentication for non-root users
 * **Deliverable-3: Submit screenshot of successful ssh auth to server from your new user**
+In /etc/ssh/sshd_config, change PasswordAuthentication to say yes
+<img width="601" height="111" alt="image" src="https://github.com/user-attachments/assets/09ac84fd-e28c-4576-8159-c26dc1665bca" />
+
+Hit a quick "sudo systemctl restart sshd". Then try to SSH in with the new username.
+<img width="574" height="231" alt="image" src="https://github.com/user-attachments/assets/2ecba6a1-bd17-41e3-bb4f-9447751d6f50" />
+
 ## Step 5: Terminate Instance
 * Once you are done - terminate the instance so there are no charges
 * **Deliverable-4: Submit screenshot showing terminated instance**
