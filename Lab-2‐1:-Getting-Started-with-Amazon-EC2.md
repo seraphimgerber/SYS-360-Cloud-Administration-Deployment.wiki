@@ -47,6 +47,8 @@ d. Save
 14. It can take a few minutes for the instance to be ready so that you can connect to it. Check that your instance has passed its status checks; you can view this information in the Status Checks column.
 
 **Deliverable-1: Submit Screenshot that shows your instance running in EC2 Console**
+<img width="805" height="200" alt="image" src="https://github.com/user-attachments/assets/25fb25a9-f656-43cb-88e6-e8961df68788" />
+<img width="848" height="79" alt="image" src="https://github.com/user-attachments/assets/8ce1052f-37a2-4bb8-b346-b254873ad5a6" />
 
 ## Step 2: Connect to your instance
 There are several ways to connect to your Linux instance. For more information, see [Connect to your Linux instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html).
