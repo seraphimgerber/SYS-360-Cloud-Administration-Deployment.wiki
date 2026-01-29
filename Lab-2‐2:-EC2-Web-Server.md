@@ -13,10 +13,16 @@ Requirements:
 * Install/configure/start a web service on your instance (e.g. Apache)
 * Prof. Google is OK!
 * **Deliverable-1: Submit screenshot of successful connection to web service from your workstation browser**
+I used [this source](https://httpd.apache.org/docs/2.4/install.html) to set up Apache. Also added a rule in the security group to allow inbound HTTP.
+<img width="715" height="292" alt="image" src="https://github.com/user-attachments/assets/5b7d0224-d129-4a24-a8f7-f925eece8340" />
+Access using the public DNS name.
+
 ## Step 3: Create a custom homepage for your web server
 * Create a custom home page for your webserver with your name and date. 
 * Make sure your file is in the correct path and is named properly
 * **Deliverable-2: Submit screenshot of successful connection to your custom web page from lab computer browser**
+<img width="601" height="262" alt="image" src="https://github.com/user-attachments/assets/e822b29a-ab6c-4578-8ff5-4ed4fda46a6d" />
+
 ## Step 4: Create a new user on your instance and allow password SSH for that user
 * By default, most EC2 instances only allow key authentication.
 * Add a new user and update the SSH configuration to allow for password authentication for non-root users
