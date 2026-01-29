@@ -15,6 +15,7 @@ Requirements:
 * **Deliverable-1: Submit screenshot of successful connection to web service from your workstation browser**
 I used [this source](https://httpd.apache.org/docs/2.4/install.html) to set up Apache. Also added a rule in the security group to allow inbound HTTP.
 <img width="715" height="292" alt="image" src="https://github.com/user-attachments/assets/5b7d0224-d129-4a24-a8f7-f925eece8340" />
+
 Access using the public DNS name.
 
 ## Step 3: Create a custom homepage for your web server
