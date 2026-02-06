@@ -22,4 +22,4 @@ We will be using Windows Instances in future labs - so this is good practice. **
 2. **Submit Screenshot: Connection to instance via RDP**
 
 ## Step 4 - Terminate Instances
-1.** Submit Screenshot showing that the Instances are terminated**
+1. **Submit Screenshot showing that the Instances are terminated**
