@@ -14,6 +14,10 @@ For this (and future) labs, you will need to AWS CLI (Command Line Interface) to
 2. Run "aws --version" to verify installation
 3. **Submit screenshot of aws --version output**
 
+I had to restart my Windows VM for the installation to apply.
+
+<img width="327" height="40" alt="{E856FE62-BCBB-4EE9-AE3E-44E82775AA0C}" src="https://github.com/user-attachments/assets/ebbcab99-0031-4b50-9b56-1542fe1e5164" />
+
 ## Step 2 - Configure AWS CLI
 AWS CLI uses an API to work with AWS services.  For security, the API requires a valid:
 
