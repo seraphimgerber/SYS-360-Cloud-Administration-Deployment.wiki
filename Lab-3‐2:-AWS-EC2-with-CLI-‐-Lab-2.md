@@ -29,5 +29,10 @@ We will be using Windows Instances in future labs - so this is good practice. **
 1. Research how to connect using RDP to a Windows instance in AWS
 2. **Submit Screenshot: Connection to instance via RDP**
 
+<img width="1912" height="1033" alt="image" src="https://github.com/user-attachments/assets/b687de5d-8fbf-4ed1-a31f-480137f41841" />
+
 ## Step 4 - Terminate Instances
 1. **Submit Screenshot showing that the Instances are terminated**
+
+<img width="740" height="167" alt="image" src="https://github.com/user-attachments/assets/695f74b1-89ff-4804-b926-29b3a64f4cdb" />
+
