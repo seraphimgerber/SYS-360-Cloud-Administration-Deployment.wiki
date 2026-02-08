@@ -13,8 +13,16 @@ In this lab, you will build upon the activities from Lab 3-1 - by launching 2 in
 ## Step 2 - Query specific information on Instances from CLI
 Using the reference at: https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html
 1. **Submit Screenshot:** Use the describe-instances command to just output the instance-ids  of running instances  (Hint: "instance-id" (query) and "instance-state-name" (filter)
+
+<img width="644" height="88" alt="image" src="https://github.com/user-attachments/assets/4841ad2d-abf7-4f62-b78a-df40226be64a" />
+
 2. **Submit Screenshot:** Use the describe-instances command to just output the instance-ids and public IP address of running instances (add query for PublicIpAddress - may need to study reference or google for syntax)
+
+<img width="645" height="117" alt="image" src="https://github.com/user-attachments/assets/597fb613-356e-4b2b-84bf-a40cb8501f1b" />
+
 3.** Submit Screenshot:** Use the describe-instances command to just output the instance-ids and public IP address of only Windows,  running instances (Hint "platform")
+
+<img width="649" height="76" alt="image" src="https://github.com/user-attachments/assets/69e393cf-d073-4f49-944b-85f35b5ac51a" />
 
 ## Step 3 - Use RDP to Connect to your Windows Instance
 We will be using Windows Instances in future labs - so this is good practice. **You do not need to use CLI for this - using the AWS Web Console is fine**
