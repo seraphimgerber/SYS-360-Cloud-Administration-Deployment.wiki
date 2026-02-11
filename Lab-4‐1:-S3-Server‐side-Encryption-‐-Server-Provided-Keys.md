@@ -1,0 +1,1 @@
+## AWS S3 Encryption Lab  - Part 1
