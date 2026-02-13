@@ -42,7 +42,16 @@ Use AWS CLI to use client provided keys for SSE in S3
 * Use the s3 cp command to download the file you added - but this time use the same set of sse-c switches - and it should work!
 **Submit:**
 * **Screenshot of terminal output  of successful CLI upload of file using your client key**
+
+<img width="796" height="52" alt="image" src="https://github.com/user-attachments/assets/9d107e9c-419d-418c-97fe-8ca2eb79c5f7" />
+
+<img width="853" height="202" alt="image" src="https://github.com/user-attachments/assets/35910020-e503-43cf-9d17-59febff3adc2" />
+
 * **Screenshot of terminal output  of successful CLI download of file using your client key**
+
+<img width="810" height="58" alt="image" src="https://github.com/user-attachments/assets/c2b89449-3c5c-4781-8c7a-48aa437874d3" />
+
+<img width="224" height="357" alt="image" src="https://github.com/user-attachments/assets/d2731aec-6a12-46b3-bbd6-ee7615639178" />
 
 To repeat you will be creating syntax similar to this:
 **For upload:**
