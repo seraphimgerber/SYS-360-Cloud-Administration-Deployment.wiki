@@ -59,9 +59,19 @@ Click Upload to add a file to your S3 Bucket
 
 **Submit: Screenshot showing properties of a file in your S3 bucket that is encrypted with S3 Master Key**
 
+<img width="930" height="596" alt="{D2C89526-5EB4-4BEE-8989-51489B067264}" src="https://github.com/user-attachments/assets/09a0df31-2962-4052-a5f8-9c0b5ec37872" />
+
+<img width="899" height="195" alt="{E984D4B1-658C-46F4-B814-E4BE471D0C80}" src="https://github.com/user-attachments/assets/5572d136-7492-4089-9ed5-e63d3304e0c9" />
+
 ### **Step 4 - Use native AWS KMS SSE  (KMS Master Key) to protect a file in S3 Bucket**
 Using the mostly the same process as above - upload another file to your S3 Bucket, **but this time protect it using the AWS KMS Master Key you created in Step 2**
 
 **Submit: Screenshot showing properties of a file in your S3 bucket that is encrypted with your AWS KMS key**
+
+<img width="934" height="585" alt="{4CC1BEB4-5EB7-4DA8-9D12-D4536E819161}" src="https://github.com/user-attachments/assets/72b43bf7-ac9e-459c-8b85-37c6b0432f3f" />
+
+<img width="922" height="298" alt="{7E293D52-4FC8-46D1-806E-1F9B2735C658}" src="https://github.com/user-attachments/assets/4ad2c90c-7c52-4173-9179-64d8098d530b" />
+
+<img width="142" height="89" alt="{DBD819F2-3380-45E9-B6BD-3C5F28CC1328}" src="https://github.com/user-attachments/assets/b540649a-0401-473b-8817-2082049c96a9" />
 
 **NOTE:  You will continue using the same S3 bucket in the next lab.**
