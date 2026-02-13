@@ -34,6 +34,8 @@ An easy way to think of object storage service like S3, is to compare it to Goog
   * Upload a small file as a test
   * **Submit screenshot of your S3 bucket with a file stored in it.**
 
+<img width="1199" height="381" alt="{CBA4C5FE-5376-4002-BF06-5E29C37F2CAB}" src="https://github.com/user-attachments/assets/9cccedab-e22b-4a59-b28e-2d3df0f4a3fa" />
+
 ### **Step 2 - Create a Customer Managed Key in KMS**
 1. Go back to the main AWS Console Screen
 2. Select the Key Management Service (You can search at top)
@@ -45,6 +47,8 @@ An easy way to think of object storage service like S3, is to compare it to Goog
   * **Again - select "vocareum", "voclabs", and "vocareum-eventbridge" on page 2**
 8. Click finish to create key
 9. **Submit screenshot of your KMS key listed in the console**
+
+<img width="937" height="203" alt="{8CCED9B6-C4E8-4BE9-9509-B9B2A3608707}" src="https://github.com/user-attachments/assets/791e3c91-b910-4f81-8397-b87c27ebcfa5" />
 
 ### **Step 3 - Use native S3 SSE (S3 Master Key) to protect a file in S3 Bucket**
 Click Upload to add a file to your S3 Bucket
