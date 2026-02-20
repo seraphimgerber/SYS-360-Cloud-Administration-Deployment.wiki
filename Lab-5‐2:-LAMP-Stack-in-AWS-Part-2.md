@@ -54,36 +54,46 @@ The default installation of the MariaDB server has several features that are gre
 
 **To install phpMyAdmin**
 
-Install the required dependencies.
+1. Install the required dependencies.
 
-[ec2-user ~]$ sudo yum install php-mbstring -y
-Restart Apache.
+> [ec2-user ~]$ sudo yum install php-mbstring -y
 
-[ec2-user ~]$ sudo systemctl restart httpd
-Restart php-fpm.
+2. Restart Apache.
 
-[ec2-user ~]$ sudo systemctl restart php-fpm
-Navigate to the Apache document root at /var/www/html.
+> [ec2-user ~]$ sudo systemctl restart httpd
 
-[ec2-user ~]$ cd /var/www/html
-Select a source package for the latest phpMyAdmin release from [https://www.phpmyadmin.net/downloadsLinks to an external site.](https://www.phpmyadmin.net/downloads). To download the file directly to your instance, copy the link and paste it into a wget command, as in this example:
+3. Restart php-fpm.
 
-[ec2-user html]$ wget https://www.phpmyadmin.net/downloads/phpMyAdmin-latest-all-languages.tar.gz
-Create a phpMyAdmin folder and extract the package into it with the following command.
+> [ec2-user ~]$ sudo systemctl restart php-fpm
 
-[ec2-user html]$ mkdir phpMyAdmin && tar -xvzf phpMyAdmin-latest-all-languages.tar.gz -C phpMyAdmin --strip-components 1
-Delete the phpMyAdmin-latest-all-languages.tar.gz tarball.
+4. Navigate to the Apache document root at /var/www/html.
 
-[ec2-user html]$ rm phpMyAdmin-latest-all-languages.tar.gz
-(Optional) If the MySQL server is not running, start it now.
+> [ec2-user ~]$ cd /var/www/html
 
-[ec2-user ~]$ sudo systemctl start mariadb
-In a web browser, type the URL of your phpMyAdmin installation. This URL is the public DNS address (or the public IP address) of your instance followed by a forward slash and the name of your installation directory. For example:
+5. Select a source package for the latest phpMyAdmin release from [https://www.phpmyadmin.net/downloads](https://www.phpmyadmin.net/downloads). To download the file directly to your instance, copy the link and paste it into a **wget** command, as in this example:
 
-http://my.public.dns.amazonaws.com/phpMyAdmin
+> [ec2-user html]$ wget https://www.phpmyadmin.net/downloads/phpMyAdmin-latest-all-languages.tar.gz
+
+6. Create a phpMyAdmin folder and extract the package into it with the following command.
+
+> [ec2-user html]$ mkdir phpMyAdmin && tar -xvzf phpMyAdmin-latest-all-languages.tar.gz -C phpMyAdmin --strip-components 1
+
+7. Delete the phpMyAdmin-latest-all-languages.tar.gz tarball.
+
+> [ec2-user html]$ rm phpMyAdmin-latest-all-languages.tar.gz
+
+8. (Optional) If the MySQL server is not running, start it now.
+
+> [ec2-user ~]$ sudo systemctl start mariadb
+
+9. In a web browser, type the URL of your phpMyAdmin installation. This URL is the public DNS address (or the public IP address) of your instance followed by a forward slash and the name of your installation directory. For example:
+
+> http://my.public.dns.amazonaws.com/phpMyAdmin
+
 You should see the phpMyAdmin login page.
 
-Log in to your phpMyAdmin installation with the root user name and the MySQL root password you created earlier.
+10. Log in to your phpMyAdmin installation with the root user name and the MySQL root password you created earlier.
 
-SUBMIT: Screenshot showing successful PHP MyAdmin Login
-Do NOT terminate Instance - as you will be using it for a future lab.
+11. **SUBMIT: Screenshot showing successful PHP MyAdmin Login**
+
+**Do NOT terminate Instance - as you will be using it for a future lab.**
