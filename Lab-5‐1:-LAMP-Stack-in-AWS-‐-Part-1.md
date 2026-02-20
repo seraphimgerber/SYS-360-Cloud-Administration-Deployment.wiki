@@ -105,6 +105,9 @@ Now, ec2-user (and any future members of the apache group) can add, delete, and 
 
 **SUBMIT: Screenshot of Apache Test Page (showing address bar with your EC2 DNS name)**
 
+<img width="566" height="218" alt="{71FB9CEF-783C-4928-B460-4A6F62A45D25}" src="https://github.com/user-attachments/assets/39ce360d-a9be-4e25-8edb-64edefe192f1" />
+
+
 ## Step 2: Test your LAMP server
 
 If your server is installed and running, and your file permissions are set correctly, your ec2-user account should be able to create a PHP file in the /var/www/html directory that is available from the internet.
@@ -130,6 +133,8 @@ If you do not see this page, verify that the /var/www/html/phpinfo.php file was 
 If any of the required packages are not listed in your output, install them with the **sudo yum install package** command. Also verify that the php7.2 and lamp-mariadb10.2-php7.2 extras are enabled in the output of the **amazon-linux-extras** command.
 
 3. **SUBMIT: Screenshot of PHPInfo page (showing EC2 Public DNS name in Browser)**
+
+http://ec2-3-89-103-244.compute-1.amazonaws.com/phpinfo.php
 
 4. Delete the phpinfo.php file. Although this can be useful information, it should not be broadcast to the internet for security reasons.
 
