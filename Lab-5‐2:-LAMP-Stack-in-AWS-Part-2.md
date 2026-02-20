@@ -48,6 +48,8 @@ The default installation of the MariaDB server has several features that are gre
 
 **Submit: Screenshot showing the mariadb status as active**
 
+<img width="1091" height="475" alt="{ECDA6F58-561E-473C-A1A9-8A3287AC60E2}" src="https://github.com/user-attachments/assets/c6e37898-9343-4140-881f-0e358f2ed3e9" />
+
 ## Step 4:  Install phpMyAdmin
 
 [phpMyAdmin](https://www.phpmyadmin.net/) is a web-based database management tool that you can use to view and edit the MySQL databases on your EC2 instance. Follow the steps below to install and configure phpMyAdmin on your Amazon Linux instance.
@@ -95,5 +97,7 @@ You should see the phpMyAdmin login page.
 10. Log in to your phpMyAdmin installation with the root user name and the MySQL root password you created earlier.
 
 11. **SUBMIT: Screenshot showing successful PHP MyAdmin Login**
+
+<img width="882" height="617" alt="{3589C0B3-3858-4FB7-91DF-43B29D424601}" src="https://github.com/user-attachments/assets/f5f6bcb1-d46c-4902-a3d4-f88e47b51019" />
 
 **Do NOT terminate Instance - as you will be using it for a future lab.**
