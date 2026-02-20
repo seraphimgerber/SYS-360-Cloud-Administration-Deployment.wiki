@@ -227,3 +227,5 @@ If the httpd service is not running, start it.
 
 <img width="1207" height="653" alt="{157D991A-935F-4102-BCE1-DDFF98C291BB}" src="https://github.com/user-attachments/assets/fb637277-6daa-4867-b917-a727eddaa0fd" />
 
+<img width="979" height="591" alt="{4AAF20EF-1D72-4554-825B-72D8FCAE1D3D}" src="https://github.com/user-attachments/assets/fa839b05-0588-4a4c-91d3-30c908dd1912" />
+
