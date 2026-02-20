@@ -91,39 +91,48 @@ If you are unable to see the Apache test page, check that the security group you
 
 * Change the group ownership of /var/www and its contents to the apache group.
 
-[ec2-user ~]$ sudo chown -R ec2-user:apache /var/www
-To add group write permissions and to set the group ID on future subdirectories, change the directory permissions of /var/www and its subdirectories.
+> [ec2-user ~]$ sudo chown -R ec2-user:apache /var/www
 
-[ec2-user ~]$ sudo chmod 2775 /var/www && find /var/www -type d -exec sudo chmod 2775 {} \;
-To add group write permissions, recursively change the file permissions of /var/www and its subdirectories:
+* To add group write permissions and to set the group ID on future subdirectories, change the directory permissions of /var/www and its subdirectories.
 
-[ec2-user ~]$ find /var/www -type f -exec sudo chmod 0664 {} \;
+> [ec2-user ~]$ sudo chmod 2775 /var/www && find /var/www -type d -exec sudo chmod 2775 {} \;
+
+* To add group write permissions, recursively change the file permissions of /var/www and its subdirectories:
+
+> [ec2-user ~]$ find /var/www -type f -exec sudo chmod 0664 {} \;
+
 Now, ec2-user (and any future members of the apache group) can add, delete, and edit files in the Apache document root, enabling you to add content, such as a static website or a PHP application.
 
-SUBMIT: Screenshot of Apache Test Page (showing address bar with your EC2 DNS name)
+**SUBMIT: Screenshot of Apache Test Page (showing address bar with your EC2 DNS name)**
 
-Step 2: Test your LAMP server
+## Step 2: Test your LAMP server
+
 If your server is installed and running, and your file permissions are set correctly, your ec2-user account should be able to create a PHP file in the /var/www/html directory that is available from the internet.
 
-To test your LAMP server
+**To test your LAMP server**
 
-Create a PHP file in the Apache document root.
+1. Create a PHP file in the Apache document root.
 
-[ec2-user ~]$ echo "<?php phpinfo(); ?>" > /var/www/html/phpinfo.php
+> [ec2-user ~]$ echo "<?php phpinfo(); ?>" > /var/www/html/phpinfo.php
+
 If you get a "Permission denied" error when trying to run this command, try logging out and logging back in again to pick up the proper group permissions that you configured in Step 1.
 
-In a web browser, type the URL of the file that you just created. This URL is the public DNS address of your instance followed by a forward slash and the file name. For example:
+2. In a web browser, type the URL of the file that you just created. This URL is the public DNS address of your instance followed by a forward slash and the file name. For example:
 
-http://my.public.dns.amazonaws.com/phpinfo.php
+> http://my.public.dns.amazonaws.com/phpinfo.php
+
 You should see the PHP information page.
 
 If you do not see this page, verify that the /var/www/html/phpinfo.php file was created properly in the previous step. You can also verify that all of the required packages were installed with the following command.
 
-[ec2-user ~]$ sudo yum list installed httpd mariadb-server php-mysqlnd
-If any of the required packages are not listed in your output, install them with the sudo yum install package command. Also verify that the php7.2 and lamp-mariadb10.2-php7.2 extras are enabled in the output of the amazon-linux-extras command.
+> [ec2-user ~]$ sudo yum list installed httpd mariadb-server php-mysqlnd
 
-SUBMIT: Screenshot of PHPInfo page (showing EC2 Public DNS name in Browser)
-Delete the phpinfo.php file. Although this can be useful information, it should not be broadcast to the internet for security reasons.
+If any of the required packages are not listed in your output, install them with the **sudo yum install package** command. Also verify that the php7.2 and lamp-mariadb10.2-php7.2 extras are enabled in the output of the **amazon-linux-extras** command.
 
-[ec2-user ~]$ rm /var/www/html/phpinfo.php
+3. **SUBMIT: Screenshot of PHPInfo page (showing EC2 Public DNS name in Browser)**
+
+4. Delete the phpinfo.php file. Although this can be useful information, it should not be broadcast to the internet for security reasons.
+
+> [ec2-user ~]$ rm /var/www/html/phpinfo.php
+
 You should now have a fully functional LAMP web server. If you add content to the Apache document root at /var/www/html, you should be able to view that content at the public DNS address for your instance.
