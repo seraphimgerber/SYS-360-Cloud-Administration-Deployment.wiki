@@ -220,4 +220,10 @@ If the httpd service is not running, start it.
 
 **6. SUBMIT: Screenshot of Post-Install Wordpress Site.**
 
+<img width="1081" height="914" alt="{EED221D3-7925-4943-A68F-908C28523024}" src="https://github.com/user-attachments/assets/20a87787-0398-4f2b-8f5a-c0332b2def9c" />
+
+
 **7. SUBMIT URL to your Wordpress Site.**
+
+<img width="1207" height="653" alt="{157D991A-935F-4102-BCE1-DDFF98C291BB}" src="https://github.com/user-attachments/assets/fb637277-6daa-4867-b917-a727eddaa0fd" />
+
