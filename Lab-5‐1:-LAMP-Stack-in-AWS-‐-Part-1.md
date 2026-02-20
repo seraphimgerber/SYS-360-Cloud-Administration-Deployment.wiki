@@ -134,7 +134,7 @@ If any of the required packages are not listed in your output, install them with
 
 3. **SUBMIT: Screenshot of PHPInfo page (showing EC2 Public DNS name in Browser)**
 
-http://ec2-3-89-103-244.compute-1.amazonaws.com/phpinfo.php
+<img width="1113" height="659" alt="{2E7887D9-FD71-4DC0-B1F8-FCF319DB026A}" src="https://github.com/user-attachments/assets/978adf1a-0e7f-400e-938c-5f4d182062e5" />
 
 4. Delete the phpinfo.php file. Although this can be useful information, it should not be broadcast to the internet for security reasons.
 
