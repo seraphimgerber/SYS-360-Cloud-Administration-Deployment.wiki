@@ -50,13 +50,18 @@ To create a new Music table using the DynamoDB console:
 here is what I have: 
 **10. Submit: Screenshot of 8 entries in table**
 
+<img width="1256" height="466" alt="image" src="https://github.com/user-attachments/assets/5331b49c-cc1b-4d16-9a89-9a34dcb67831" />
+
+
 ## Step 3: Query Data
 1. Choose Query.
 2. For Partition key, enter <an artist in your table>, and then choose Run.
 
 3. Play around with the filters to see how they work!
+
 **4. Submit: Screenshot of a successful query**
- 
+
+<img width="1267" height="284" alt="image" src="https://github.com/user-attachments/assets/b67f68a9-b0f8-4ef8-8d58-55cfa66111d4" />
 
 ## Step 4: Create a Global Secondary Index
 1. In the navigation pane on the left side of the console, choose Tables.
@@ -76,6 +81,8 @@ here is what I have:
 9. Once Active - you can query using that Index
 10. Perform a query using that index (AlbumTitle)
 **11. Submit: Screenshot of successful query of AlbumTitle index)**
+
+<img width="1281" height="178" alt="image" src="https://github.com/user-attachments/assets/cde473c7-5029-48d8-8c63-06164af16a0d" />
 
 ## Step 5: Importing Logs and other Files into DynamoDB
 DynamoDB makes it really easy to import files from AWS S3.
