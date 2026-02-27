@@ -110,6 +110,7 @@ DynamoDB makes it really easy to import files from AWS S3.
 
 ## Step 6: Troubleshooting Import
 1. Follow the Validation Error in DynamoDB to get to the error logs in CloudWatch
+
 **2. Submit Screenshot: Showing the specifics of why the 2 items failed import**
 
 ## Step 7: Clean Up
