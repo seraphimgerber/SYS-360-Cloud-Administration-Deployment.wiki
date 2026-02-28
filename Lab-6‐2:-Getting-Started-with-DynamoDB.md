@@ -108,10 +108,18 @@ DynamoDB makes it really easy to import files from AWS S3.
 6. Once the table is active, run a query 
 **7. Submit: Screenshot of successful query of new table**
 
+<img width="1252" height="650" alt="image" src="https://github.com/user-attachments/assets/3999f6b3-bc34-43a5-8926-faedde98eb27" />
+
+<img width="1252" height="650" alt="image" src="https://github.com/user-attachments/assets/3f090ccb-d93f-42b8-adee-d2834b5548c3" />
+
 ## Step 6: Troubleshooting Import
 1. Follow the Validation Error in DynamoDB to get to the error logs in CloudWatch
 
 **2. Submit Screenshot: Showing the specifics of why the 2 items failed import**
+
+<img width="1618" height="677" alt="image" src="https://github.com/user-attachments/assets/ea6ca7ba-f831-4850-abef-56993df19362" />
+
+The items failed import due to data2.json missing the PK key. If you remove data2.json, the table will successfully import without errors.
 
 ## Step 7: Clean Up
 Once you have all your screenshots - delete your 2 Tables from DynamoDB - and your S3 Bucket
