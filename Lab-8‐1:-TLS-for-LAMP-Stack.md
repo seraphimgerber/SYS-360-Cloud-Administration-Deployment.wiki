@@ -90,6 +90,11 @@ If a page loads, it means that you have successfully configured TLS on your serv
 
 8. **SUBMIT: Screenshot of your site loaded in a browser - with the HTTPS and address of your server visible**
 
+<img width="927" height="148" alt="image" src="https://github.com/user-attachments/assets/40625a8a-fb4f-4b13-8959-abb6f018bc5a" />
+
+<img width="454" height="170" alt="image" src="https://github.com/user-attachments/assets/49fc81ee-e0f2-4ed4-8a3a-ae234ba3c306" />
+
+
 ## Step 2: Test and harden your TLS Server
 
 On the [Qualys SSL Lab](https://www.ssllabs.com/ssltest/)site, enter the Public DNS  name of your server, (e.g. https://ec2-54-210-91-192.compute-1.amazonaws.com/) 
