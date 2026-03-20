@@ -119,11 +119,15 @@ If all goes well, your Windows Instance should be sending metrics and Security l
 
 **Submit: Screenshot of Failed Login log entries in CloudWatch**
 
+<img width="2297" height="761" alt="{CA064A78-90FA-4BBB-8F8A-45678F9A84B7}" src="https://github.com/user-attachments/assets/b76320e0-6ec1-42a0-a3a3-e5d4e63b4c18" />
+
 6. Go to Metrics-All Metrics - and you should have a CWAgent Namespace - click on that
 7. You should see some metrics (likely one for Logical Disk Space and another for Memory %
 8. Graph one of them (it may take 15 minutes or so for data to show up)
 
 **Submit screenshot of graphed CWAgent Metric**
+
+<img width="1203" height="770" alt="{347426EF-FC2F-457F-9A79-B152073215AE}" src="https://github.com/user-attachments/assets/95480146-ae55-41c8-95a5-acff81c263e1" />
 
 ## Step 7 - Terminate your Windows instance
 To avoid charges, once you have your screenshots, please terminate your Windows server
