@@ -27,6 +27,8 @@ You can monitor your instances using **Amazon CloudWatch**, which collects and p
 6. To change the statistic or the period for the metric, choose the Graphed metrics tab. Choose the column heading or an individual value, and then choose a different value.
 7. **Submit Screenshot of your CloudWatch Graph for CPU Utilization of your Running Instance**
 
+<img width="1204" height="529" alt="{8A504957-E077-491F-B3C5-C8A870153696}" src="https://github.com/user-attachments/assets/8af0ce56-16d1-4f96-a28a-e69aaecb3bd8" />
+
 ## Task 3: CloudWatch Graphs in EC2 Console
 You can also open the Amazon EC2 console and view the monitoring graphs from Cloudwatch for an instance on the Monitoring tab. Each graph is based on one of the available Amazon EC2 metrics.
 
