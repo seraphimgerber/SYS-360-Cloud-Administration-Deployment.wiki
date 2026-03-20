@@ -154,3 +154,6 @@ Though shown here on several lines for readability, the directive must be on a s
 4. Test your server again on [Qualys SSL Labs](https://www.ssllabs.com/ssltest/), you may see that some of the warnings are gone (might want to Clear cache). If the score was already A and does not change much, that is also okay. Note that default configuration does not always yield an A.
 
 5. **Submit: Screenshot of your Qualys SSL Lab Report**
+
+<img width="1132" height="792" alt="image" src="https://github.com/user-attachments/assets/9302bede-126f-4951-89ca-8e19e34a68b9" />
+
