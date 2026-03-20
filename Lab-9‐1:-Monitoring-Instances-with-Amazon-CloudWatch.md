@@ -75,6 +75,7 @@ For this task, we will generate an alarm if a threshold for Network Packets In i
         * You should also see an Alarm for the instance show up in the EC2 Console 
 
 **Submit Screenshot of Alarm with details (click on the alarm link)**
+<img width="1090" height="652" alt="{BEED1F1C-83D6-49F9-BE2D-41662F3E0FDD}" src="https://github.com/user-attachments/assets/b08dbff6-ff38-41f8-afc1-ff23b7cdbc5b" />
 
 ## Last Task: Turn off Detailed Monitoring
 **Once you have collected all your screenshots - go to EC2 Console - Instances - Select Instance - Actions - Manage and Troubleshoot - Manage Detailed Monitoring - uncheck Enable**
