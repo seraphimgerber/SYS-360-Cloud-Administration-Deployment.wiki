@@ -47,6 +47,8 @@ You can also open the Amazon EC2 console and view the monitoring graphs from Clo
 
 **Submit Screenshot of CPU Utilization Graph taken from EC2 Console**
 
+<img width="940" height="581" alt="{29C4EA08-9AF8-4589-9226-3FB17F346407}" src="https://github.com/user-attachments/assets/8fa25ca7-f8ae-4c38-ae74-cce01eb045b6" />
+
 ## Task 4: Generating Alarms in CoudWatch
 For this task, we will generate an alarm if a threshold for Network Packets In is exceeded.  
 
