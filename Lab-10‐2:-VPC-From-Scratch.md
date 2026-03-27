@@ -123,9 +123,23 @@ Now that your VPC and Subnets are created, you can test them with some EC2 insta
 
 **1. New VPC Details**
 
+<img width="1037" height="758" alt="{350D31C2-818E-4A47-9C4D-8CB408A64A57}" src="https://github.com/user-attachments/assets/c585847d-ef38-48d5-b62e-2808b4462a25" />
+
 **2. New Subnet Details**
 
+<img width="1229" height="406" alt="{A0575AFC-6486-4F71-8902-6A798DC49FD4}" src="https://github.com/user-attachments/assets/8b904c30-9caf-44ef-9305-4ca2fa8a658e" />
+
+<img width="1051" height="580" alt="{6C8A5A6A-3D08-43E4-9346-4B402F282459}" src="https://github.com/user-attachments/assets/6313b8f1-6e71-462a-80b0-5e24f5900c5a" />
+
+<img width="1037" height="606" alt="{E9252A94-892F-4A89-91DA-CCE4F3DE13FE}" src="https://github.com/user-attachments/assets/bd84aaf5-1c42-4ee9-bb47-0e61d122a5e3" />
+
 **3. New Routing Table Details**
+
+<img width="1039" height="361" alt="{F0B34770-A30C-4030-B799-B9A0908CCC9E}" src="https://github.com/user-attachments/assets/32949adc-4304-43e2-ad94-ee990079aaa2" />
+
+<img width="1039" height="473" alt="{CBE9740E-5D5B-4770-90E5-C12E9834664B}" src="https://github.com/user-attachments/assets/1ac83810-5cd2-40b1-a133-75a4f2ae2c44" />
+
+<img width="1037" height="500" alt="{F14154B3-C6B0-4A58-B054-DC7C9C5D2BB4}" src="https://github.com/user-attachments/assets/c3b31dfb-6023-4e7f-b3b7-b4a512138495" />
 
 **4. Pings from Private Instance (success to Public, Fail to Internet)**
 
