@@ -76,6 +76,7 @@ When you launch an EC2 instance into a VPC, you must specify the subnet in which
 1. You will notice that no Public IP is assigned, so you cannot SSH into the system remotely
 **Submit Screenshot of your Running Instance using your new VPC**
 
+<img width="1009" height="610" alt="{5907FF34-CB9B-4646-93E3-1A5D0D732E9A}" src="https://github.com/user-attachments/assets/8768a2a5-6ac2-4b86-81dc-54506c85eff2" />
 
 ## Step 4: Assign an Elastic IP address to your instance
 In the previous step, you launched your instance into a public subnet — a subnet that has a route to an internet gateway. However, the instance in your subnet also needs a public IPv4 address to be able to communicate with the internet. By default, an instance in a non-default VPC is not assigned a public IPv4 address. In this step, you'll allocate an Elastic IP address to your account, and then associate it with your instance.
@@ -99,9 +100,18 @@ Your instance is now accessible from the internet.
 1. Start apache2 with systemctl
 1. From a browser, you should be able to browse to your new server!
 1. **Submit Screenshot of apache page loaded using Elastic IP**
+
+<img width="895" height="185" alt="{827530BB-7F0A-4250-89A9-F9285125AC41}" src="https://github.com/user-attachments/assets/e8f61cae-cae5-46b8-b5db-d983a4895500" />
+
+<img width="1127" height="493" alt="{E4B7ED4F-0760-4A37-B5BB-10608F551E8C}" src="https://github.com/user-attachments/assets/2832cbd0-1e6e-4322-bf19-e4fee104ecca" />
+
 **DNS**
 1. Can add/update your DuckDNS account for your new server (duckdns.org)
 1. It can take a bit to propagate across DNS
     * Try: [https://dnschecker.org/](https://dnschecker.org/)
     * You can put in your hostname and run tests - after a while you will see it start to propagate across the world!
 1. **Submit Screenshot of your server web page loaded using a dns name**
+
+<img width="1124" height="300" alt="{EEFCE9CC-320A-4AFD-BA5F-DDAC618B5766}" src="https://github.com/user-attachments/assets/c6291e03-dde6-4af1-a3bf-467a4cf3d8aa" />
+
+<img width="987" height="367" alt="{850DFACF-F0C9-425E-A140-5E97C4E6233E}" src="https://github.com/user-attachments/assets/733ee27a-aeb0-4fd5-aeec-392c8bc14e5a" />
