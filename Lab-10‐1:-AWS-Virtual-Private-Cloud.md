@@ -25,6 +25,8 @@ In this step, you'll use the Amazon VPC service in the Amazon VPC console to cre
 1. A status window shows the work in progress. When the work completes, choose View VPC
 1. **Submit Screenshot of your new VPC**
 
+<img width="1031" height="261" alt="{768A33F4-8C52-46A5-B9E3-935D147B5821}" src="https://github.com/user-attachments/assets/1c7e48ca-f96e-4225-961f-ee51abb9ad53" />
+
 ## Step 2. View information about your VPC
 After you've created the VPC, you can view information about the subnet, the internet gateway, and the route tables. The VPC that you created has two route tables — a main route table that all VPCs have by default, and a custom route table that was created by the wizard. The custom route table is associated with your subnet, which means that the routes in that table determine how the traffic for the subnet flows. If you add a new subnet to your VPC, it uses the main route table by default.
 
@@ -34,12 +36,23 @@ After you've created the VPC, you can view information about the subnet, the int
 1. In the navigation pane, choose Your VPCs. Take note of the name and the ID of the VPC that you created (look in the Name and VPC ID columns). You will use this information to identify the components that are associated with your VPC.
 1. In the navigation pane, choose Subnets. The console displays the subnet that was created when you created your VPC. You can identify the subnet by its name in Name column, or you can use the VPC information that you obtained in the previous step and look in the VPC column.
     * **Submit Screenshot**
+
+<img width="1253" height="399" alt="{FE60D3BF-3133-429E-8472-E2BDB85117AF}" src="https://github.com/user-attachments/assets/11561f8c-4636-4e5d-9828-24ebd39d2e80" />
+
 1. In the navigation pane, choose Internet Gateways. You can find the internet gateway that's attached to your VPC by looking at the VPC column, which displays the ID and the name (if applicable) of the VPC.
     * **Submit Screenshot**
+
+<img width="1252" height="324" alt="{CEE2DB42-E9B1-4ADF-94DA-ED1B253B03B1}" src="https://github.com/user-attachments/assets/b075e1b3-5691-4dde-84cc-474d8ef5a19e" />
+
+<img width="1031" height="343" alt="{AE0DF038-30CB-4DD7-9AE8-E8A9DB170592}" src="https://github.com/user-attachments/assets/1a057a2a-a66c-442c-bf40-4e300a79d3f0" />
+
 1. In the navigation pane, choose Route Tables. Select the custom route table (the Main column displays No), and then choose the Routes tab to display the route information in the details pane:
     *One of the rows in the table is the local route, which enables instances within the VPC to communicate. This route is present in every route table by default, and you can't remove it.
     * The other row shows the route that the Amazon VPC wizard added to enable traffic destined for the internet (0.0.0.0/0) to flow from the subnet to the internet gateway.
     * **Submit Screenshot**
+
+<img width="1248" height="501" alt="{7CA79AEC-7F91-406A-B68C-6F5F1716C0F6}" src="https://github.com/user-attachments/assets/07054831-a19c-4fdb-9469-8ac1c0643871" />
+
 1. Select the main route table. The main route table has a local route, but no other routes.
 
 ## Step 3: Launch an instance into your VPC
