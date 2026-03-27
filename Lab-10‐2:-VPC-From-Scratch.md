@@ -116,6 +116,9 @@ Now that your VPC and Subnets are created, you can test them with some EC2 insta
 1. The Private Instance should be able to ping the Public Instance but not the Internet **(Screenshot)**
 1. The Public Instance should be able to ping Private Instance and the Internet **(Screenshot)**
 
+<img width="742" height="570" alt="{46E44E65-606F-4A82-A7D6-B96883FA40E2}" src="https://github.com/user-attachments/assets/d2a58009-1cc5-4d3d-9b5f-4d54ae99a54a" />
+
+
 **Submission Screenshots**
 
 **1. New VPC Details**
@@ -126,4 +129,8 @@ Now that your VPC and Subnets are created, you can test them with some EC2 insta
 
 **4. Pings from Private Instance (success to Public, Fail to Internet)**
 
+
+
 **5. Pings from Public Instance (success to Private, Success to Internet)**
+
+<img width="742" height="570" alt="{46E44E65-606F-4A82-A7D6-B96883FA40E2}" src="https://github.com/user-attachments/assets/d2a58009-1cc5-4d3d-9b5f-4d54ae99a54a" />
