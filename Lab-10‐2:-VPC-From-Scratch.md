@@ -117,8 +117,13 @@ Now that your VPC and Subnets are created, you can test them with some EC2 insta
 1. The Public Instance should be able to ping Private Instance and the Internet **(Screenshot)**
 
 **Submission Screenshots**
+
 **1. New VPC Details**
-**1. New Subnet Details**
-**1. New Routing Table Details**
-**1. Pings from Private Instance (success to Public, Fail to Internet)**
-**1. Pings from Public Instance (success to Private, Success to Internet)**
+
+**2. New Subnet Details**
+
+**3. New Routing Table Details**
+
+**4. Pings from Private Instance (success to Public, Fail to Internet)**
+
+**5. Pings from Public Instance (success to Private, Success to Internet)**
