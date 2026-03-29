@@ -114,6 +114,9 @@ Now that your VPC and Subnets are created, you can test them with some EC2 insta
     * Then, use scp to copy your aws ssh key to the Public instance
     * You should then be able to SSH from the Public Instance to the Private Instance
 1. The Private Instance should be able to ping the Public Instance but not the Internet **(Screenshot)**
+
+<img width="612" height="290" alt="{32AC3D38-B433-4D4E-9669-B500799FC464}" src="https://github.com/user-attachments/assets/d604a74c-ca11-470a-904d-030698be74f4" />
+
 1. The Public Instance should be able to ping Private Instance and the Internet **(Screenshot)**
 
 <img width="742" height="570" alt="{46E44E65-606F-4A82-A7D6-B96883FA40E2}" src="https://github.com/user-attachments/assets/d2a58009-1cc5-4d3d-9b5f-4d54ae99a54a" />
@@ -143,6 +146,7 @@ Now that your VPC and Subnets are created, you can test them with some EC2 insta
 
 **4. Pings from Private Instance (success to Public, Fail to Internet)**
 
+<img width="612" height="290" alt="{32AC3D38-B433-4D4E-9669-B500799FC464}" src="https://github.com/user-attachments/assets/0934604c-026b-4cc1-9820-aa58fffd2520" />
 
 
 **5. Pings from Public Instance (success to Private, Success to Internet)**
