@@ -56,10 +56,10 @@ Now the Instances launched within PrivateSubnet will have access to the Internet
 
 2. Screenshot of a successful ping of 8.8.8.8 from your Private Instance
 
-<img width="558" height="414" alt="image" src="https://github.com/user-attachments/assets/1065003a-1be4-43dc-9d74-be3bec0e7d91" />
+<img width="588" height="363" alt="image" src="https://github.com/user-attachments/assets/21a198ec-17df-4e02-9abd-d3a82752d646" />
 
 3. Screenshot of successful nc install on Private Instance (just running nc and getting the error is fine)
  
-<img width="855" height="492" alt="image" src="https://github.com/user-attachments/assets/d0a4f043-22f6-4196-a278-78081d049e5c" />
+<img width="865" height="490" alt="image" src="https://github.com/user-attachments/assets/ff46be57-0f70-46d7-a033-ae93f989e805" />
 
-<img width="339" height="62" alt="image" src="https://github.com/user-attachments/assets/edf50d7c-ca0a-4fc3-9f56-8fc7bd20c494" />
+<img width="359" height="66" alt="image" src="https://github.com/user-attachments/assets/5fd144dd-e3a0-4e28-88d0-69f9c319a004" />
