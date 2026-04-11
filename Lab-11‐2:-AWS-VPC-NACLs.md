@@ -50,11 +50,14 @@ You should set up two instances on your Public subnet - one will be a Jump Box-B
     * Curl from Private instance on port 80 and 8080
         * **Take screenshot showing successful curls**
 
+<img width="692" height="329" alt="image" src="https://github.com/user-attachments/assets/0c064443-9379-4043-9cbd-a8614d327f97" />
 
 * Test FTP access from Private instance
     * Run "nc cosmosweb.champlain.edu 21" from terminal
     * This opens a direct TCP/21 socket to the FTP server
     * **Take Screenshot of banner**
+
+<img width="421" height="98" alt="image" src="https://github.com/user-attachments/assets/40df0c0d-0d6b-4f3a-ab08-1f63933b0449" />
 
 ## NACLs
 
