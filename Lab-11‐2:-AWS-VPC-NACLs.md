@@ -83,7 +83,13 @@ Create Rules for each that will do the following to match our goals
 <img width="1298" height="728" alt="image" src="https://github.com/user-attachments/assets/1dff4e5b-aaa9-4676-917a-cb08f9ed9b84" />
 
     * **Successful port 8080 curl from Private Instance**
+
+<img width="406" height="142" alt="image" src="https://github.com/user-attachments/assets/885f4ad7-8c39-4bd9-9a45-5a6c0287b3de" />
+
     * **Blocked/Timed out nc on port 21 from Private Instance to cosmosweb.champlain.edu**
+
+<img width="444" height="58" alt="image" src="https://github.com/user-attachments/assets/105b020c-3f4b-41f7-bd66-8fd922d2bf1f" />
+
     * **Public NACL rules**
 
 <img width="1640" height="293" alt="image" src="https://github.com/user-attachments/assets/b0e83bd1-b6b4-4dca-b22c-63d51377a978" />
