@@ -79,10 +79,22 @@ Create Rules for each that will do the following to match our goals
     * Allow all other inbound access from Public subnet
 * **Screenshots:**
     * **Blocked port 8080 to Public Instance Web from your workstation**
+
+<img width="1298" height="728" alt="image" src="https://github.com/user-attachments/assets/1dff4e5b-aaa9-4676-917a-cb08f9ed9b84" />
+
     * **Successful port 8080 curl from Private Instance**
     * **Blocked/Timed out nc on port 21 from Private Instance to cosmosweb.champlain.edu**
     * **Public NACL rules**
+
+<img width="1640" height="293" alt="image" src="https://github.com/user-attachments/assets/b0e83bd1-b6b4-4dca-b22c-63d51377a978" />
+
+<img width="1629" height="287" alt="image" src="https://github.com/user-attachments/assets/f1e52cd7-1e11-4280-97d2-739bd385ec27" />
+
     * **Private NACL rules**
+
+<img width="1511" height="291" alt="image" src="https://github.com/user-attachments/assets/c7911ac7-ce37-460a-837e-5cb59f27f106" />
+
+<img width="1512" height="293" alt="image" src="https://github.com/user-attachments/assets/c7f8a29f-f97c-4b49-9b8a-7c788bc82a93" />
 
 **Remember - these are stateless - so outbound and inbound allow rules are important**
 
