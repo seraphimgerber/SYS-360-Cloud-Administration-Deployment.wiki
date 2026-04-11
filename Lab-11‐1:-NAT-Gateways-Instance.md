@@ -52,7 +52,14 @@ Now the Instances launched within PrivateSubnet will have access to the Internet
 
 1. Screenshot of your PrivateSubnet RouteTable showing it is using the NAT Instance
 
+<img width="825" height="499" alt="image" src="https://github.com/user-attachments/assets/ee672386-aa6a-45c3-9b8d-62e94a40d91c" />
+
 2. Screenshot of a successful ping of 8.8.8.8 from your Private Instance
+
+<img width="558" height="414" alt="image" src="https://github.com/user-attachments/assets/1065003a-1be4-43dc-9d74-be3bec0e7d91" />
 
 3. Screenshot of successful nc install on Private Instance (just running nc and getting the error is fine)
  
+<img width="855" height="492" alt="image" src="https://github.com/user-attachments/assets/d0a4f043-22f6-4196-a278-78081d049e5c" />
+
+<img width="339" height="62" alt="image" src="https://github.com/user-attachments/assets/edf50d7c-ca0a-4fc3-9f56-8fc7bd20c494" />
