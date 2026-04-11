@@ -54,3 +54,9 @@
 [Lab 10-1: AWS Virtual Private Cloud](https://github.com/seraphimgerber/SYS-360-Cloud-Administration-Deployment/wiki/Lab-10%E2%80%901:-AWS-Virtual-Private-Cloud)
 
 [Lab 10-2: VPC From Scratch](https://github.com/seraphimgerber/SYS-360-Cloud-Administration-Deployment/wiki/Lab-10%E2%80%902:-VPC-From-Scratch)
+
+### Module 11 - Layered Security in AWS VPC
+
+[Lab 11‐1: NAT Gateways Instance](https://github.com/53raphim/SYS-360-Cloud-Administration-Deployment/wiki/Lab-11%E2%80%901:-NAT-Gateways-Instance)
+
+[Lab 11‐2: AWS VPC NACLs](https://github.com/53raphim/SYS-360-Cloud-Administration-Deployment/wiki/Lab-11%E2%80%902:-AWS-VPC-NACLs)
