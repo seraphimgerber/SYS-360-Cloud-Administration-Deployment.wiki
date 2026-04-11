@@ -42,8 +42,15 @@ You should set up two instances on your Public subnet - one will be a Jump Box-B
 * Test access to your web server, should be able to access:
     * Webpage from workstation browser on port 80 and 8080
         * **Take Screenshots (2) showing both ports**
+
+<img width="457" height="331" alt="image" src="https://github.com/user-attachments/assets/3f045825-1b69-4c3c-bc48-24b72a29153c" />
+
+<img width="576" height="280" alt="image" src="https://github.com/user-attachments/assets/80d2a613-5d34-4ed4-b0d1-26b21a1e5a26" />
+
     * Curl from Private instance on port 80 and 8080
         * **Take screenshot showing successful curls**
+
+
 * Test FTP access from Private instance
     * Run "nc cosmosweb.champlain.edu 21" from terminal
     * This opens a direct TCP/21 socket to the FTP server
